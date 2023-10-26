@@ -77,3 +77,34 @@ O link para a [Universidade do Algarve][ualg], ou para o [Github][1], ou para [G
 ## Imagens 
 
 ![Imortal Tricolor](https://i.redd.it/p7cgx2y9dvv71.jpg)
+
+## Tabelas
+
+Número | Nome | Código Postal | Localidade
+------: | :---- | ------------- | :-------- |
+82451  | Lucas | 8005 501 | Faro
+
+## Emojis
+
+🍻
+⚡
+🚗 
+
+## Listas de Tarefas
+
+- [ ] Treinar
+- [ ] Estudar para frequência
+- [x] Abastecer a carrinha
+
+## Alerta do Github
+
+> [!NOTE]
+> Uma nota de texto
+
+> [!IMPORTANT]
+> Uma nota importante 
+
+> [!WARNING]
+> Uma nota de aviso
+
+[Ligação à página da Sintaxe básica]()
