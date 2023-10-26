@@ -32,3 +32,35 @@ Podem ser criadas utilizando *, -, +
 4. Flamengo
 5. Palmeiras
 6. Athletico Paranaense
+
+## Formatação
+
+_negrito_ para itálico basta _ (underscore) ao redor da palavra (sem espaços)
+
+**itálico** para negrito basta circular a palavra (sem espaços) com *(dois asteríscos)* 
+
+~~rasurado~~ é como uma reunião de família, dois ~ de cada lado
+
+``fonte monoespaçada`` dois ` para cada lado
+
+## Citação de texto
+
+> Sic Parvis Magna, grandes histórias de pequenos começos
+>
+> --Nathan Drake
+
+## Código
+
+Para códigos de uma linha: `print('Hello, World!')` basta envolver com um ` de cada lado
+
+Caso queira um "bocado", basta usar três sinais "```" e com quatro espaços para bloccos, como "if" e "for"
+
+```python
+if __name__ == '__main__':
+    print('Hello, World!')
+```
+
+## Links
+
+* [GTA VI](https://www.youtube.com/watch?v=dQw4w9WgXcQ&pp=ygUXbmV2ZXIgZ29ubmEgZ2l2ZSB5b3UgdXA%3D)
+* Um link para o README superior [README](../blob/main/README.md)
